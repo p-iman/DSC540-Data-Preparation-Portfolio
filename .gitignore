@@ -1,0 +1,10 @@
+# Ignore secret API files
+APIkeys.json
+
+# Ignore local raw data sheets
+*.xlsx
+*.csv
+
+# Ignore python checkpoints
+.ipynb_checkpoints/
+__pycache__/
